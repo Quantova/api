@@ -13,3 +13,7 @@ An error reply is the object `{"error":"<code>","message":"<text>"}`. The codes 
 The methods are `node_info`, `head`, `validators`, `chain_params`, `staking_state`, `get_account`, `get_transaction`, `submit_transaction`, `get_block`, `pending`, `supply`, `get_container`, `get_storage`, `get_events`, `finalized_head`, `burn_block`, and `burn_heights_after`.
 
 Every method's request and response, field by field with an example, is in [rpc.md](rpc.md).
+
+## Security
+
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
